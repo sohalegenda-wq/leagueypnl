@@ -1,0 +1,24 @@
+{
+  "name": "tpnl-coach-academy",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit",
+    "test": "node --disable-warning=ExperimentalWarning --experimental-strip-types --test tests/*.test.ts",
+    "seed:build": "node scripts/seed.mjs",
+    "seed:local": "npm run seed:build && wrangler d1 execute tpnl-coach-academy --local --file=.generated/seed.sql",
+    "seed:remote": "npm run seed:build && wrangler d1 execute tpnl-coach-academy --remote --file=.generated/seed.sql"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261127.1",
+    "@types/node": "^22.15.0",
+    "miniflare": "5.20261123.1-beta",
+    "typescript": "^5.9.3",
+    "wrangler": "4.168.0"
+  }
+}
