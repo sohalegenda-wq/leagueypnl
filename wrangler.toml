@@ -5,7 +5,6 @@ compatibility_date = "2026-01-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "tpnl-coach-academy"
-database_id = "00000000-0000-0000-0000-000000000000"
-
+database_id = "99a552f9-d9eb-4104-9519-45a0a5057126"
 [triggers]
 crons = ["*/5 * * * *"]
